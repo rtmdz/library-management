@@ -1,0 +1,15 @@
+http://localhost:8080/api/books?utm_
+
+http://localhost:8080/api/authors?utm_
+
+http://localhost:8080/api/categories?utm_
+
+http://localhost:8080/api/users?
+
+http://localhost:8080/api/loans/overdue
+
+http://localhost:8080/api/loans
+
+http://localhost:8080/api/books/
+
+http://localhost:8080/api/books (eroor)
